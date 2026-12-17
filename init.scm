@@ -1,5 +1,5 @@
 (require "system-theme-hx/system-theme.scm")
-(auto-theme "github_dark_dimmed" "nord_light")
+(auto-theme "jetbrains_dark" "solarized_light")
 
 (require "oil/oil.scm")
 (oil-configure! #false #false)

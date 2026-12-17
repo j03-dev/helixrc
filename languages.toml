@@ -65,6 +65,14 @@ grammar = "xit"
 comment-token = "#"
 indent = { tab-width = 2, unit = "  " }
 
+[[language]]
+name = "xit-conflict"
+scope = "source.xit-conflict"
+file-types = []
+grammar = "xit"
+comment-token = "#"
+indent = { tab-width = 2, unit = "  " }
+
 [[grammar]]
 name = "xit"
 source = { path = "/home/manohy/.local/share/steel/cogs/xit/grammar/xit" }

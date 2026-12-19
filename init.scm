@@ -1,5 +1,5 @@
 (require "system-theme-hx/system-theme.scm")
-(auto-theme "jetbrains_dark" "solarized_light")
+(auto-theme "jetbrains_dark" "wolf-alabaster-light-mono")
 
 (require "oil/oil.scm")
 (oil-configure! #false #false)
